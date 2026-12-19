@@ -13,19 +13,24 @@ class BankCard {
   bool withoutContactPayment = true;
 }
 
-//Оплата
-void pay() {
-  bool isPayment = true;
-}
+void main() {
+  //Оплата
+  void pay() {
+    bool isPayment = true;
+  }
 
-//Оплата в интернете
-void onlinePay() {
-  bool onlinePayment = true;
-}
+  //Оплата в интернете
+  void onlinePay() {
+    bool onlinePayment = true;
+  }
 
-//Перевод средств
-void moneyTransfer() {
-  bool cashTrsnsfer = true;
-}
+  //Перевод средств
+  void moneyTransfer() {
+    bool cashTrsnsfer = true;
+  }
 
-//Блокировка карты
+  //Блокировка карты
+  void blockCard() {
+    bool cashTransfer = false;
+  }
+}
